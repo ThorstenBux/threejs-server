@@ -11,7 +11,7 @@ import fs from 'fs'
 const { window } = new JSDOM();
 global.document = window.document;
 
-const port: number = 3000
+const port: number = 3001
 
 class App {
     private server: http.Server
@@ -103,7 +103,7 @@ class App {
 
         setInterval(() => {
             this.render()
-        }, 100)
+        }, 1)
     }
 
     public Start() {
